@@ -286,3 +286,6 @@ textarea.input{min-height:96px;resize:vertical;line-height:1.6}
 @media (max-width:960px){.levels,.kits{grid-template-columns:1fr}}
 .result .btn-line{color:var(--bx-2);border-color:var(--bx-2)}
 .result .btn-line:hover{background:var(--ivory)}
+.kit-cover{width:calc(100% + 56px);max-width:none;margin:-30px -28px 8px;height:auto;aspect-ratio:652/488;object-fit:cover;border-bottom:1px solid var(--line)}
+.kit-files{font-size:14px!important;font-weight:700;color:var(--ink)!important}
+.kit-check{font-size:15px;font-weight:700;color:var(--bx-2);text-decoration:underline;text-underline-offset:3px}
