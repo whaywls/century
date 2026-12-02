@@ -305,3 +305,7 @@ textarea.input{min-height:96px;resize:vertical;line-height:1.6}
 .calc-card ul{margin:0;padding-left:18px;font-size:15px;color:var(--ink-2)}
 .calc-card .go{margin-top:auto;color:var(--bx-3);font-weight:700}
 @media (max-width:640px){.calc-hub{grid-template-columns:1fr}.calc-card{padding:24px}}
+
+/* 첫 화면 세목 안내 링크 */
+.point a.more{color:var(--bx-3);font-weight:700;font-size:15px}
+.point a.more:hover{text-decoration:underline;text-underline-offset:3px}
