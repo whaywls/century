@@ -343,3 +343,34 @@ textarea.input{min-height:96px;resize:vertical;line-height:1.6}
 .g-item h2{font-family:var(--serif);font-size:22px;color:var(--bx-2);margin:6px 0}
 .g-item p{font-size:15px;color:var(--ink-2)}
 @media (max-width:640px){.g-wrap{padding:0 20px}.g-sec{padding:36px 0 60px}.answer{font-size:16px;padding:18px 18px}.g-body p,.g-body li{font-size:16px}.g-table{font-size:14px}.g-table th,.g-table td{padding:9px 8px}.g-links{grid-template-columns:1fr}}
+/* ===== 대표 세무사 소개 (/about/) ===== */
+.ab-prof{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:start}
+.ab-photo{border:1px solid var(--gold-line);box-shadow:0 18px 36px rgba(36,8,7,.18)}
+.ab-photo img{width:100%;height:auto}
+.ab-prof h2{font-family:var(--serif);font-size:clamp(26px,3vw,34px);color:var(--ink)}
+.ab-prof h2 small{display:block;font-family:var(--sans);font-size:14px;letter-spacing:.24em;color:var(--bx-3);font-weight:700;margin-bottom:6px}
+.ab-one{font-size:18px;color:var(--ink-2);margin:14px 0 22px}
+.ab-facts{display:grid;grid-template-columns:110px 1fr;margin:0;border-top:1px solid var(--line)}
+.ab-facts dt,.ab-facts dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.ab-facts dt{color:var(--ink-3);font-weight:500}
+.ab-facts dd{color:var(--ink)}
+.ab-tl{list-style:none;padding:0;margin:14px 0 0;border-left:2px solid var(--gold-line)}
+.ab-tl li{position:relative;padding:0 0 22px 26px}
+.ab-tl li::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--gold)}
+.ab-tl li.now::before{background:var(--bx-2);border-color:var(--bx-2)}
+.ab-tl b{display:block;font-size:18px;color:var(--ink)}
+.ab-tl span{font-size:16px;color:var(--ink-2)}
+.ab-cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.ab-case{background:var(--ivory);border:1px solid var(--line);border-top:3px solid var(--bx-2);padding:22px 24px}
+.ab-case small{font-size:12px;letter-spacing:.2em;color:var(--gold);font-weight:700}
+.ab-case h3{font-family:var(--serif);font-size:20px;color:var(--bx-2);margin:6px 0 8px}
+.ab-case p{font-size:15px;color:var(--ink-2);line-height:1.75}
+.ab-case a{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--bx-3);text-decoration:underline;text-underline-offset:3px}
+.ab-steps{counter-reset:s;list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.ab-steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:16px 18px;border:1px solid var(--line);background:#fff}
+.ab-steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);font-weight:700;font-size:20px;color:var(--gold)}
+.ab-steps b{color:var(--ink)}
+@media (max-width:760px){.ab-prof{grid-template-columns:1fr;gap:26px}.ab-photo{max-width:260px}.ab-cases{grid-template-columns:1fr}.ab-facts{grid-template-columns:92px 1fr}}
+.career a.more{margin-left:auto;align-self:flex-end;color:var(--bx-3);font-weight:700;font-size:15px;white-space:nowrap}
+.career a.more:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:760px){.career a.more{margin-left:0;align-self:flex-start}}
