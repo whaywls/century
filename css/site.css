@@ -309,3 +309,37 @@ textarea.input{min-height:96px;resize:vertical;line-height:1.6}
 /* 첫 화면 세목 안내 링크 */
 .point a.more{color:var(--bx-3);font-weight:700;font-size:15px}
 .point a.more:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ===== 절세 가이드 (쟁점별 페이지) ===== */
+.g-wrap{max-width:860px;margin:0 auto;padding:0 32px}
+.g-sec{padding:56px 0 80px;background:#fff}
+.answer{background:var(--ivory);border:1px solid var(--line);border-left:5px solid var(--gold);padding:22px 26px;font-size:18px;line-height:1.8;color:var(--ink)}
+.answer b{color:var(--bx-2)}
+.answer small{display:block;font-size:13px;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:6px}
+.byline{margin:14px 0 0;font-size:14px;color:var(--ink-3)}
+.byline b{color:var(--ink-2)}
+.g-body h2{font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);color:var(--ink);margin:48px 0 16px;padding-top:8px;border-top:1px solid var(--line)}
+.g-body h2:first-of-type{border-top:0}
+.g-body p,.g-body li{font-size:17px;color:var(--ink-2);line-height:1.85}
+.g-body p+p{margin-top:12px}
+.g-body ul,.g-body ol{padding-left:22px;margin:10px 0}
+.g-body li{margin-bottom:8px}
+.g-body li b,.g-body p b{color:var(--ink)}
+.g-table{width:100%;border-collapse:collapse;margin:14px 0;font-size:16px;background:#fff}
+.g-table th,.g-table td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}
+.g-table th{background:var(--bx-2);color:var(--gold-2);font-weight:700}
+.g-table td b{color:var(--bx-2)}
+.g-note{font-size:14px;color:var(--ink-3);margin-top:8px}
+.g-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.g-links a{display:flex;justify-content:space-between;gap:12px;align-items:center;border:1px solid var(--line);padding:16px 20px;font-weight:500;font-size:16px;background:var(--ivory);transition:border-color .15s}
+.g-links a::after{content:"→";color:var(--gold);font-weight:700;flex:none}
+.g-links a:hover{border-color:var(--gold)}
+.g-law{background:var(--ivory-2);padding:18px 22px;font-size:14px;color:var(--ink-2);margin-top:12px}
+.g-law li{font-size:14px;margin-bottom:4px}
+.g-list{display:grid;gap:14px}
+.g-item{display:block;background:#fff;border:1px solid var(--line);border-left:4px solid var(--bx-2);padding:22px 26px;transition:box-shadow .2s}
+.g-item:hover{box-shadow:0 12px 26px rgba(36,8,7,.12)}
+.g-item small{font-size:12px;letter-spacing:.24em;color:var(--gold);font-weight:700}
+.g-item h2{font-family:var(--serif);font-size:22px;color:var(--bx-2);margin:6px 0}
+.g-item p{font-size:15px;color:var(--ink-2)}
+@media (max-width:640px){.g-wrap{padding:0 20px}.g-sec{padding:36px 0 60px}.answer{font-size:16px;padding:18px 18px}.g-body p,.g-body li{font-size:16px}.g-table{font-size:14px}.g-table th,.g-table td{padding:9px 8px}.g-links{grid-template-columns:1fr}}
