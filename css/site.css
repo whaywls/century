@@ -290,3 +290,18 @@ textarea.input{min-height:96px;resize:vertical;line-height:1.6}
 .kit-files{font-size:14px!important;font-weight:700;color:var(--ink)!important}
 .kit-check{font-size:15px;font-weight:700;color:var(--bx-2);text-decoration:underline;text-underline-offset:3px}
 .kit-note{font-size:13.5px!important;color:var(--bx-3)!important;background:var(--ivory);border-left:3px solid var(--bx-3);padding:8px 12px}
+
+/* 첫 화면: 위 작은 문구를 제목(h1) 안에 넣어도 모양은 그대로 */
+.hero h1 .eyebrow{display:block;font-family:var(--sans);line-height:1.6;margin-bottom:24px}
+@media (max-width:640px){.hero h1 .eyebrow{margin-bottom:16px}}
+
+/* 세금계산기 모음 */
+.calc-hub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.calc-card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--bx-2);padding:32px 30px;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s,transform .2s}
+.calc-card:hover{box-shadow:0 16px 32px rgba(36,8,7,.14);transform:translateY(-2px)}
+.calc-card small{font-size:12px;letter-spacing:.28em;color:var(--gold);font-weight:700}
+.calc-card h2{font-family:var(--serif);font-size:26px;color:var(--bx-2)}
+.calc-card p{font-size:16px;color:var(--ink-2)}
+.calc-card ul{margin:0;padding-left:18px;font-size:15px;color:var(--ink-2)}
+.calc-card .go{margin-top:auto;color:var(--bx-3);font-weight:700}
+@media (max-width:640px){.calc-hub{grid-template-columns:1fr}.calc-card{padding:24px}}
