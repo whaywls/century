@@ -36,3 +36,4 @@
 - [셀프신고 꾸러미](https://taxcentury.co.kr/kit/): 종합소득세·증여세·양도세 셀프신고 전자책과 엑셀 계산시트
 - [증여세 셀프신고 자가체크](https://taxcentury.co.kr/kit/check/): 질문 9개로 셀프신고 가능 여부를 하·중·상으로 판단
 - [조 세무사 절세연구소 (네이버 블로그)](https://blog.naver.com/taxcentury): 양도·상속·증여 칼럼
+- [혼자 하는 세금신고 (티스토리 블로그)](https://taxcentury.tistory.com/): 같은 세무사가 쓰는 질문형 칼럼. 양도세·증여세·상속세·종합소득세 셀프신고 기준과 계산법 (2026년 기준)

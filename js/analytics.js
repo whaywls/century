@@ -28,6 +28,7 @@
     else if (h.indexOf('tel:') === 0) send('phone_click', { link_text: label(a) });
     else if (h.indexOf('kmong.com') > -1) send('kmong_click', { link_text: label(a), book: a.getAttribute('data-link') || '' });
     else if (h.indexOf('blog.naver.com') > -1) send('blog_click', { link_text: label(a) });
+    else if (h.indexOf('tistory.com') > -1) send('tistory_click', { link_text: label(a) });
   }, true);
 
   // 계산하기 버튼, 상담예약 양식 제출
